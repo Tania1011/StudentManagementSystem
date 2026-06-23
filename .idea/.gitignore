@@ -1,0 +1,119 @@
+# ==========================
+# IntelliJ IDEA
+# ==========================
+
+# Default ignored files
+/shelf/
+/workspace.xml
+# Environment-dependent path to Maven home directory
+/mavenHomeManager.xml
+
+.idea/
+*.iml
+
+# User-specific files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+
+# IntelliJ generated files
+.idea/**/contentModel.xml
+
+# SonarLint
+.idea/**/sonarlint/
+
+# ==========================
+# Java build output
+# ==========================
+
+out/
+
+# ==========================
+# Maven
+# ==========================
+
+target/
+
+# Maven Wrapper JAR (keep if using Maven Wrapper)
+!.mvn/wrapper/maven-wrapper.jar
+
+# ==========================
+# Gradle (if ever used)
+# ==========================
+
+.gradle/
+build/
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+
+# ==========================
+# Temporary files
+# ==========================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ==========================
+# OS generated files
+# ==========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+.directory
+
+# ==========================
+# Environment files
+# ==========================
+
+.env
+.env.*
+
+# ==========================
+# Test reports
+# ==========================
+
+surefire-reports/
+failsafe-reports/
+
+# ==========================
+# Selenium artifacts
+# ==========================
+
+screenshots/
+downloads/
+
+# ==========================
+# Coverage reports
+# ==========================
+
+coverage/
+jacoco.exec
+
+# ==========================
+# Generated archives
+# ==========================
+
+*.zip
+*.tar
+*.gz
+
+# ==========================
+# Miscellaneous
+# ==========================
+
+*.class
